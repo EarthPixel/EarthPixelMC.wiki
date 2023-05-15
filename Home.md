@@ -1,0 +1,3 @@
+Welcome to EarthPixel, the ultimate Minecraft Earth experience! Our server is dedicated to providing an exciting and immersive survival experience for players of all versions, with support for Forge mods to enhance the game. Our goal is to create the best Earth server possible, bringing together players from every corner of the world to explore and build their own countries.
+
+In EarthPixel, you can create your own nation and invite others to join you, or choose to go it alone and build your own path. Our server is designed to encourage cooperation and competition, with the option to participate in wars with other countries. With an ever-evolving world and a dedicated community of players, there's always something new to discover in EarthPixel.
